@@ -1,8 +1,8 @@
 class ClaudeTelegram < Formula
   desc "Use Claude Code from Telegram: live terminal, keypad, activity feed, images"
   homepage "https://github.com/hamed-elfayome/claude-telegram"
-  url "https://github.com/hamed-elfayome/claude-telegram/releases/download/v1.0.0-beta.1/claude-telegram-1.0.0-beta.1.tar.gz"
-  sha256 "cefaa0f75a5e015f952ac2017c0c1f1c01ec8e0a5ff539a3a0affbad3ebc980f"
+  url "https://github.com/hamed-elfayome/claude-telegram/releases/download/v1.0.0-beta.2/claude-telegram-1.0.0-beta.2.tar.gz"
+  sha256 "cc1f8d5b339323559322a0ab165174b7b2639d4d7196aacca4ea771225c881b6"
   license "Apache-2.0"
 
   depends_on :macos
